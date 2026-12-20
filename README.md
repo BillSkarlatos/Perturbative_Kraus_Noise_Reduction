@@ -124,9 +124,6 @@ Fidelity of corrected system: 0.97
 For academic or research use, please cite:
 > Pending . . .
 
-## License
-This repository is available under the [MIT License](LICENSE).
-
 ## Acknowledgments
 This work builds upon [Qiskit](https://qiskit.org/) and is informed by ongoing research in quantum noise suppression and error mitigation strategies.
 
